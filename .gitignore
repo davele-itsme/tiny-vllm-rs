@@ -1,0 +1,28 @@
+# Cargo build artifacts
+debug/
+target/
+
+# Rustfmt backup files
+**/*.rs.bk
+
+# Windows debugging symbols
+*.pdb
+
+# Mutation testing artifacts
+**/mutants.out*/
+
+# Rust compiler crash reports
+rustc-ice-*.txt
+
+# Model weights
+/models/
+*.safetensors
+*.gguf
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
