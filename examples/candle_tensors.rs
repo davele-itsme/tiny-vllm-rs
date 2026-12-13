@@ -1,6 +1,6 @@
 use candle_core::{Device, Result, Tensor};
 
-pub(crate) fn main() -> Result<()> {
+fn main() -> Result<()> {
     let device = Device::new_metal(0)?;
 
     let tensor = matrix_multiplication(&device)?;

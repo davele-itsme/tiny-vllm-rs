@@ -3,5 +3,9 @@ name = "tiny-vllm-rs"
 version = "0.1.0"
 edition = "2024"
 
+[[example]]
+name = "candle_tensors"
+test = true
+
 [dependencies]
 candle-core = { version = "0.11.1", features = ["metal"] }
