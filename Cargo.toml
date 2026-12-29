@@ -9,6 +9,7 @@ test = true
 
 [dependencies]
 candle-core = { version = "0.11.1", features = ["metal"] }
+minijinja = { version = "2", features = ["loader", "json"] }
 serde = { version = "1.0.230", features = ["derive"] }
 serde_json = "1.0.157"
 thiserror = "2.0.24"
